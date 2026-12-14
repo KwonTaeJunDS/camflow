@@ -1,0 +1,21 @@
+export const CAMFLOW_CONFIG = {
+  maxParticles: 25000,
+  particleLifetimeSeconds: 3,
+  particlesPerFrameTracking: 80,
+  particlesPerFrameInertia: 48,
+  particlesPerFrameAmbient: 26,
+  particlesPerFrameRemote: 40,
+  emaAlpha: 0.3,
+  inferenceIntervalMs: 33,
+  inertiaDurationMs: 500,
+  ambientDelayMs: 3000,
+  minHandDetectionConfidence: 0.7,
+  minHandPresenceConfidence: 0.7,
+  minTrackingConfidence: 0.7,
+  confidentMarkerThreshold: 0.8,
+  pinchDistanceThreshold: 0.07,
+  gestureCooldownMs: 900,
+  mediapipeVersion: '0.10.17',
+  handModelUrl:
+    'https://storage.googleapis.com/mediapipe-models/hand_landmarker/hand_landmarker/float16/latest/hand_landmarker.task',
+} as const;

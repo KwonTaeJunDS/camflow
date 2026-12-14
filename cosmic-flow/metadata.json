@@ -1,0 +1,8 @@
+{
+  "name": "Cosmic Flow",
+  "description": "Collaborate live with others to create living particle art.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}

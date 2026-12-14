@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.log
+.env*
+!.env.example
+
+# AI Studio template README, replaced by the root README
+cosmic-flow/README.md
